@@ -1,10 +1,10 @@
 FROM ubuntu:26.04
 
 ARG DEBIAN_FRONTEND=noninteractive
-ARG mavenversion=3.10.0
-ARG gradleversion=9.8.1
-ARG nvmversion=v0.40.8
-ARG codeserverversion=4.140.0
+ARG mavenversion=3.10.3
+ARG gradleversion=9.9.4
+ARG nvmversion=v0.42.0
+ARG codeserverversion=4.151.0
 
 RUN apt-get update && apt-get install -y \
 	vim \
